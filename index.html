@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>داست أوف | Dust Off — خدمات تنظيف احترافية للشركات في قطر</title>
+<meta name="description" content="داست أوف: حلول تنظيف وتعطير فاخرة للمكاتب والمطاعم والمنشآت في قطر. منتجات طبيعية 100٪ مع نظام تبديل دوري. اتصل: 30893030">
+<meta property="og:title" content="داست أوف | خدمات تنظيف احترافية — قطر">
+<meta property="og:description" content="تنظيف احترافي، إحياء لمعان، وتعطير فاخر للمنشآت في قطر. باقات من 300 ر.ق">
+<meta property="og:image" content="https://dustoff-app.vercel.app/box.jpg">
+<meta property="og:url" content="https://dustoff-app.vercel.app">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dustoff-app.vercel.app">
+
+<!-- Emoji favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* ===== CSS VARIABLES ===== */
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-dim: rgba(201,168,76,0.15);
+  --purple: #6B3FA0;
+  --purple-light: #8B5FBF;
+  --dark: #0D0B1E;
+  --dark2: #1C1A2E;
+  --dark3: #23203A;
+  --white: #FFFFFF;
+  --text-muted: rgba(255,255,255,0.6);
+  --green-wa: #25D366;
+  --green-wa-dark: #128C7E;
+}
+
+/* ===== RESET & BASE ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--dark);color:var(--white);overflow-x:hidden}
+
+/* Grain overlay */
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity:.022;pointer-events:none;z-index:9999
+}
+
+/* ===== LANG SYSTEM ===== */
+.ar-only{display:revert}
+.en-only{display:none!important}
+html[lang="en"] .ar-only{display:none!important}
+html[lang="en"] .en-only{display:revert!important}
+html[lang="en"] body{direction:ltr;text-align:left}
+span.ar-only,a.ar-only,small.ar-only,li.ar-only{display:inline}
+span.en-only,a.en-only,small.en-only,li.en-only{display:none}
+html[lang="en"] span.ar-only,html[lang="en"] a.ar-only,html[lang="en"] small.ar-only,html[lang="en"] li.ar-only{display:none!important}
+html[lang="en"] span.en-only,html[lang="en"] a.en-only,html[lang="en"] small.en-only,html[lang="en"] li.en-only{display:inline!important}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+
+/* ===== FIXED HEADER ===== */
+#site-header{position:fixed;top:0;left:0;right:0;z-index:500}
+
+/* Top bar — compact, desktop only */
+.top-bar{
+  background:rgba(13,11,30,.98);
+  border-bottom:1px solid rgba(201,168,76,.1);
+  padding:5px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.top-bar-social{display:flex;gap:5px}
+.social-icon{
+  width:28px;height:28px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(201,168,76,.2);
+  border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;
+  text-decoration:none;transition:all .25s;
+}
+.social-icon:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px)}
+.social-icon svg{width:12px;height:12px;fill:white}
+.top-bar-contact{
+  display:flex;gap:14px;font-size:11px;color:var(--text-muted);align-items:center;flex-wrap:wrap;
+}
+.top-bar-contact a{color:var(--gold-light);text-decoration:none;transition:color .2s;white-space:nowrap}
+.top-bar-contact a:hover{color:white}
+.lang-switch{background:rgba(255,255,255,.05);border-radius:30px;padding:2px;display:inline-flex;border:1px solid rgba(255,255,255,.08)}
+.lang-btn{background:transparent;border:none;color:rgba(255,255,255,.5);padding:3px 12px;border-radius:30px;cursor:pointer;font-size:11px;font-family:'Cairo',sans-serif;transition:all .2s}
+.lang-btn.active{background:var(--gold);color:var(--dark);font-weight:700}
+@media(max-width:768px){.top-bar{display:none!important}}
+
+/* Navbar */
+.navbar{
+  background:rgba(13,11,30,.97);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  padding:9px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  border-bottom:1px solid rgba(201,168,76,.12);
+}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}
+.logo-icon{
+  width:36px;height:36px;
+  background:linear-gradient(135deg,var(--gold) 0%,#A07830 100%);
+  border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font-weight:900;color:var(--dark);font-size:7.5px;text-align:center;line-height:1.2;
+  box-shadow:0 4px 14px rgba(201,168,76,.35);flex-shrink:0;
+}
+.logo-text{color:white;font-weight:700;font-size:14px;white-space:nowrap}
+.logo-text span{color:var(--gold)}
+.nav-menu{
+  display:flex;gap:12px;list-style:none;
+  overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  flex:1;padding:2px 8px;justify-content:center;
+}
+.nav-menu::-webkit-scrollbar{display:none}
+.nav-menu a{
+  color:rgba(255,255,255,.6);text-decoration:none;font-size:11.5px;transition:all .2s;
+  position:relative;padding-bottom:2px;white-space:nowrap;
+}
+.nav-menu a::after{content:'';position:absolute;bottom:0;right:0;width:0;height:1px;background:var(--gold);transition:width .3s}
+html[lang="en"] .nav-menu a::after{right:auto;left:0}
+.nav-menu a:hover{color:var(--gold)}
+.nav-menu a:hover::after{width:100%}
+.wa-nav{
+  background:linear-gradient(135deg,var(--green-wa),var(--green-wa-dark));
+  color:white;padding:7px 14px;border-radius:50px;
+  text-decoration:none;font-size:12px;font-weight:700;
+  box-shadow:0 4px 14px rgba(37,211,102,.3);transition:all .3s;white-space:nowrap;flex-shrink:0;
+}
+.wa-nav:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(37,211,102,.45)}
+
+/* ===== MARQUEE ===== */
+.marquee-strip{background:var(--gold);overflow:hidden;padding:9px 0}
+.marquee-inner{display:flex;width:max-content;animation:mqScroll 28s linear infinite}
+.marquee-inner:hover{animation-play-state:paused}
+@keyframes mqScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-item{
+  display:inline-flex;align-items:center;gap:6px;
+  color:var(--dark);font-weight:700;font-size:12.5px;
+  padding:0 16px;white-space:nowrap;
+}
+.marquee-dot{width:4px;height:4px;background:rgba(13,11,30,.35);border-radius:50%;flex-shrink:0}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;min-height:92vh;
+  display:flex;align-items:center;
+  background:linear-gradient(135deg,#0D0B1E 0%,#1a1535 50%,#0D0B1E 100%);
+  overflow:hidden;padding:70px 24px 60px;
+}
+.hero-bg-circle{
+  position:absolute;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(201,168,76,.07) 0%,transparent 70%);
+}
+.hero-bg-circle:nth-child(1){width:700px;height:700px;top:-20%;right:-10%}
+.hero-bg-circle:nth-child(2){width:500px;height:500px;bottom:-15%;left:-8%;background:radial-gradient(circle,rgba(107,63,160,.1) 0%,transparent 70%)}
+.hero-container{max-width:1100px;margin:0 auto;width:100%;position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+@media(min-width:769px){.hero-grid{grid-template-columns:1fr 1fr;gap:64px}}
+
+.hero-image-wrapper{position:relative;animation:floatUp .8s ease-out forwards;opacity:0;transform:translateY(30px)}
+@keyframes floatUp{to{opacity:1;transform:translateY(0)}}
+.hero-img-frame{position:relative;border-radius:28px;overflow:hidden}
+.hero-img-frame::before{content:'';position:absolute;inset:0;border:1px solid rgba(201,168,76,.3);border-radius:28px;z-index:2;pointer-events:none}
+.hero-main-img{width:100%;border-radius:28px;box-shadow:0 30px 60px rgba(0,0,0,.55);display:block}
+.hero-img-badge{
+  position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);
+  background:var(--gold);color:var(--dark);padding:8px 22px;border-radius:50px;
+  font-size:11.5px;font-weight:800;white-space:nowrap;
+  box-shadow:0 8px 24px rgba(201,168,76,.45);z-index:3;
+}
+.hero-stats-strip{
+  display:flex;gap:0;margin-top:20px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
+  border-radius:18px;overflow:hidden;
+}
+.hero-stat-item{flex:1;text-align:center;padding:14px 10px;position:relative}
+.hero-stat-item+.hero-stat-item::before{content:'';position:absolute;top:20%;right:0;height:60%;width:1px;background:rgba(255,255,255,.08)}
+html[lang="en"] .hero-stat-item+.hero-stat-item::before{right:auto;left:0}
+.stat-num{font-size:22px;font-weight:900;color:var(--gold);line-height:1}
+.stat-lbl{font-size:10px;color:rgba(255,255,255,.5);margin-top:3px}
+
+.hero-content{animation:fadeInSide .9s .15s ease-out forwards;opacity:0}
+@keyframes fadeInSide{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
+html[lang="en"] .hero-content{animation-name:fadeInSideEn}
+@keyframes fadeInSideEn{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold-dim);border:1px solid rgba(201,168,76,.3);color:var(--gold-light);
+  padding:5px 16px;border-radius:50px;font-size:11.5px;font-weight:600;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(23px,4vw,44px);line-height:1.25;font-weight:900;color:white;margin-bottom:10px}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;
+}
+.hero-desc{color:var(--text-muted);font-size:13.5px;line-height:1.85;margin:16px 0 26px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn-primary{
+  background:linear-gradient(135deg,var(--gold) 0%,#A07830 100%);
+  color:var(--dark);padding:12px 26px;border-radius:50px;
+  text-decoration:none;font-weight:800;font-size:13.5px;
+  box-shadow:0 6px 20px rgba(201,168,76,.4);transition:all .3s;display:inline-block;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(201,168,76,.55)}
+.btn-outline{
+  border:1px solid rgba(255,255,255,.25);color:white;
+  padding:12px 26px;border-radius:50px;text-decoration:none;font-size:13.5px;
+  transition:all .3s;display:inline-block;backdrop-filter:blur(5px);
+}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ===== SECTION COMMONS ===== */
+.section-label{display:inline-block;color:var(--gold);font-size:10.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;opacity:.85}
+.section-title{font-size:clamp(20px,3.5vw,34px);font-weight:900;margin-bottom:10px}
+.section-subtitle{color:rgba(255,255,255,.5);font-size:13.5px;line-height:1.7}
+.section-header{text-align:center;margin-bottom:46px}
+
+/* ===== WHY US / TRUST ===== */
+.whyus-section{background:var(--dark2);padding:80px 24px}
+.whyus-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:1100px;margin:0 auto 48px}
+.whyus-card{
+  background:var(--dark3);border:1px solid rgba(255,255,255,.06);
+  border-radius:22px;padding:26px 22px;width:220px;text-align:center;
+  transition:all .35s;position:relative;overflow:hidden;
+}
+.whyus-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(201,168,76,.06),transparent);
+  opacity:0;transition:opacity .3s;
+}
+.whyus-card:hover{transform:translateY(-8px);border-color:rgba(201,168,76,.25);box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.whyus-card:hover::before{opacity:1}
+.whyus-icon{font-size:36px;margin-bottom:12px;display:block}
+.whyus-title{font-size:14px;font-weight:800;color:white;margin-bottom:6px}
+.whyus-desc{font-size:12px;color:rgba(255,255,255,.5);line-height:1.6}
+
+/* Guarantees strip */
+.guarantees-strip{
+  max-width:1100px;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding-top:32px;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+.guarantee-tag{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(37,211,102,.08);border:1px solid rgba(37,211,102,.2);
+  color:rgba(255,255,255,.8);font-size:12.5px;font-weight:600;
+  padding:8px 16px;border-radius:50px;
+}
+.guarantee-tag span{color:#5edc7e;font-size:14px}
+
+/* ===== SERVICES ===== */
+.services-section{padding:80px 24px;background:var(--dark)}
+.services-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;max-width:1100px;margin:0 auto}
+.service-card{
+  background:var(--dark3);border-radius:24px;width:300px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.06);transition:all .35s;position:relative;
+}
+.service-card::after{
+  content:'';position:absolute;inset:0;border-radius:24px;
+  box-shadow:inset 0 0 0 0 rgba(201,168,76,0);transition:box-shadow .35s;pointer-events:none;
+}
+.service-card:hover{transform:translateY(-8px);border-color:rgba(201,168,76,.25)}
+.service-card:hover::after{box-shadow:inset 0 0 0 1px rgba(201,168,76,.25)}
+.service-card-top{position:relative}
+.service-card-top::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  opacity:0;transition:opacity .3s;z-index:1;
+}
+.service-card:hover .service-card-top::before{opacity:1}
+.service-img{width:100%;height:195px;object-fit:cover;display:block}
+.service-content{padding:22px;text-align:center}
+.service-title{font-size:17px;font-weight:800;margin-bottom:6px;color:white}
+.service-price{font-size:28px;font-weight:900;color:var(--gold);margin:10px 0}
+.service-price small{font-size:13px;font-weight:400;color:rgba(255,255,255,.4)}
+.service-desc{font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.6;margin-bottom:18px}
+.btn-order{
+  background:linear-gradient(135deg,var(--purple),var(--purple-light));
+  color:white;padding:9px 20px;border-radius:50px;
+  text-decoration:none;font-size:12px;font-weight:700;
+  transition:all .3s;box-shadow:0 4px 14px rgba(107,63,160,.3);display:inline-block;
+}
+.btn-order:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(107,63,160,.5)}
+
+/* Product mini row inside services */
+.products-mini{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap;padding:0 24px 24px}
+.product-mini-card{
+  background:linear-gradient(145deg,#FFFBF0,#F5EDD8);
+  border-radius:16px;padding:14px 12px;width:130px;
+  text-align:center;border:2px solid rgba(201,168,76,.3);transition:all .3s;
+}
+.product-mini-card:hover{transform:translateY(-5px) scale(1.03)}
+.product-mini-img{width:70px;height:70px;object-fit:cover;border-radius:10px;margin:0 auto 8px;display:block;border:2px solid var(--gold)}
+.product-mini-title{font-size:11.5px;font-weight:800;color:#5A3A10}
+.product-mini-desc{font-size:9.5px;color:#8B5A2B;margin-top:3px;line-height:1.3}
+
+/* Scents inline */
+.scents-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+.scent-pill{
+  background:var(--dark3);border:1px solid rgba(255,255,255,.08);
+  padding:10px 20px;border-radius:50px;display:flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:600;color:white;transition:all .3s;cursor:default;
+}
+.scent-pill:hover{border-color:var(--gold);color:var(--gold-light);transform:translateY(-2px)}
+
+/* ===== PACKAGES ===== */
+.packages-section{background:var(--dark2);padding:80px 24px;text-align:center}
+.packages-grid{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:40px}
+.package-card{
+  background:var(--dark3);border:1px solid rgba(255,255,255,.07);
+  border-radius:24px;padding:28px;width:240px;position:relative;transition:all .35s;
+}
+.package-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.package-card.popular{
+  border-color:var(--gold);
+  background:linear-gradient(145deg,#1f1c35,#252040);
+  box-shadow:0 0 0 1px rgba(201,168,76,.3),0 20px 40px rgba(0,0,0,.3);
+}
+.popular-badge{
+  position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--gold),var(--gold-light));
+  color:var(--dark);padding:5px 18px;border-radius:30px;
+  font-size:11.5px;font-weight:800;white-space:nowrap;
+}
+.package-icon{font-size:34px;margin-bottom:12px;display:block}
+.package-name{color:white;font-size:20px;font-weight:800}
+.package-days{color:var(--text-muted);font-size:12.5px;margin:7px 0 14px}
+.package-divider{height:1px;background:rgba(255,255,255,.06);margin:14px 0}
+.package-price{color:var(--gold);font-size:32px;font-weight:900}
+.package-price span{font-size:14px;font-weight:400;color:var(--text-muted)}
+.package-features{list-style:none;text-align:right;margin:14px 0}
+html[lang="en"] .package-features{text-align:left}
+.package-features li{font-size:12px;color:rgba(255,255,255,.65);padding:5px 0;display:flex;align-items:center;gap:7px}
+.package-features li::before{content:'✓';color:var(--gold);font-weight:700;flex-shrink:0}
+.package-btn{
+  background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.3);
+  color:var(--gold);padding:11px;border-radius:50px;text-decoration:none;
+  display:block;margin-top:18px;transition:all .3s;font-weight:700;font-size:13px;
+}
+.package-btn:hover{background:var(--gold);color:var(--dark)}
+.package-card.popular .package-btn{background:var(--gold);color:var(--dark)}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials-section{background:var(--dark);padding:80px 24px}
+.testimonials-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:1100px;margin:0 auto 36px}
+.testimonial-card{
+  background:var(--dark3);border:1px solid rgba(255,255,255,.06);
+  border-radius:24px;padding:26px;width:300px;position:relative;transition:all .3s;
+}
+.testimonial-card:hover{border-color:rgba(201,168,76,.25);transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.3)}
+.testimonial-card::before{
+  content:'\201C';position:absolute;top:14px;
+  font-size:68px;line-height:1;color:var(--gold);opacity:.1;
+  font-family:'Playfair Display',serif;
+}
+html[lang="ar"] .testimonial-card::before{right:18px}
+html[lang="en"] .testimonial-card::before{left:18px;content:'\201C'}
+.testimonial-stars{color:var(--gold);font-size:13px;margin-bottom:12px;letter-spacing:2px}
+.testimonial-text{font-size:13px;color:rgba(255,255,255,.72);line-height:1.85;margin-bottom:18px}
+.testimonial-author{display:flex;align-items:center;gap:10px}
+.testimonial-avatar{
+  width:42px;height:42px;border-radius:50%;
+  background:linear-gradient(135deg,var(--purple),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:17px;font-weight:700;color:white;flex-shrink:0;
+}
+.testimonial-name{font-weight:700;font-size:13.5px;color:white}
+.testimonial-role{font-size:11px;color:var(--text-muted);margin-top:2px}
+.testimonial-badge{
+  display:inline-block;background:var(--gold-dim);border:1px solid rgba(201,168,76,.2);
+  color:var(--gold-light);font-size:10px;font-weight:600;
+  padding:2px 9px;border-radius:20px;margin-top:4px;
+}
+
+/* Note about real reviews CTA */
+.reviews-note{
+  text-align:center;max-width:560px;margin:0 auto;
+  background:var(--dark3);border:1px dashed rgba(201,168,76,.2);
+  border-radius:18px;padding:22px 24px;
+}
+.reviews-note p{color:rgba(255,255,255,.5);font-size:13px;line-height:1.7;margin-bottom:14px}
+
+/* ===== CONTACT ===== */
+.contact-section{background:var(--dark2);padding:80px 24px}
+.contact-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
+@media(min-width:769px){.contact-grid{grid-template-columns:1fr 1fr}}
+.contact-detail{
+  display:flex;align-items:center;gap:14px;
+  padding:14px;background:var(--dark3);
+  border:1px solid rgba(255,255,255,.06);border-radius:14px;margin-bottom:10px;
+  transition:border-color .3s;
+}
+.contact-detail:hover{border-color:rgba(201,168,76,.2)}
+.contact-detail-icon{
+  width:42px;height:42px;border-radius:11px;
+  background:var(--gold-dim);border:1px solid rgba(201,168,76,.2);
+  display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0;
+}
+.contact-detail-label{font-size:10.5px;color:var(--text-muted);margin-bottom:3px}
+.contact-detail-value{font-size:13.5px;font-weight:700;color:white}
+.contact-detail-value a{color:var(--gold-light);text-decoration:none}
+
+/* Contact form */
+.contact-form{background:var(--dark3);border:1px solid rgba(255,255,255,.07);padding:26px;border-radius:24px}
+.form-row{margin-bottom:12px}
+.form-row label{display:block;margin-bottom:5px;font-weight:600;font-size:12px;color:rgba(255,255,255,.7)}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;padding:11px 13px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;font-family:'Cairo',sans-serif;font-size:13px;color:white;transition:border-color .2s;
+}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--gold)}
+.form-row select option{background:var(--dark2)}
+.submit-btn{
+  background:linear-gradient(135deg,var(--green-wa),var(--green-wa-dark));
+  color:white;padding:13px 28px;border:none;border-radius:50px;
+  font-weight:800;font-size:14px;cursor:pointer;width:100%;
+  transition:all .3s;display:flex;align-items:center;justify-content:center;gap:10px;
+  font-family:'Cairo',sans-serif;box-shadow:0 6px 20px rgba(37,211,102,.3);
+  position:relative;overflow:hidden;
+}
+.submit-btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,.45)}
+.submit-btn:disabled{opacity:.65;cursor:not-allowed}
+.submit-btn .btn-spinner{
+  width:18px;height:18px;border:2px solid rgba(255,255,255,.3);
+  border-top-color:white;border-radius:50%;
+  animation:spin .7s linear infinite;display:none;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Success popup */
+.success-popup{
+  position:fixed;inset:0;z-index:9000;
+  display:none;align-items:center;justify-content:center;
+  background:rgba(0,0,0,.75);backdrop-filter:blur(6px);
+}
+.success-popup.show{display:flex}
+.success-box{
+  background:var(--dark2);border:1px solid rgba(201,168,76,.3);
+  border-radius:28px;padding:40px;max-width:380px;width:90%;text-align:center;
+  animation:popIn .4s cubic-bezier(.18,.89,.32,1.28);
+}
+@keyframes popIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+.success-icon{font-size:56px;display:block;margin-bottom:14px}
+.success-title{font-size:22px;font-weight:900;color:var(--gold);margin-bottom:8px}
+.success-msg{font-size:14px;color:rgba(255,255,255,.6);line-height:1.75;margin-bottom:22px}
+.success-close{
+  background:var(--gold);color:var(--dark);border:none;
+  padding:10px 30px;border-radius:50px;font-size:14px;font-weight:700;
+  cursor:pointer;font-family:'Cairo',sans-serif;transition:all .3s;
+}
+.success-close:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,168,76,.4)}
+
+/* ===== FAQ ===== */
+.faq-section{background:var(--dark);padding:80px 24px}
+.faq-container{max-width:740px;margin:0 auto}
+.faq-item{border:1px solid rgba(255,255,255,.07);border-radius:16px;margin-bottom:10px;overflow:hidden;transition:border-color .3s}
+.faq-item.open{border-color:rgba(201,168,76,.3)}
+.faq-question{
+  width:100%;background:var(--dark3);border:none;cursor:pointer;
+  padding:16px 20px;display:flex;align-items:center;justify-content:space-between;
+  color:white;font-family:'Cairo',sans-serif;font-size:13.5px;font-weight:600;
+  text-align:right;gap:12px;transition:background .2s;
+}
+html[lang="en"] .faq-question{text-align:left}
+.faq-item.open .faq-question{background:rgba(201,168,76,.06)}
+.faq-icon{
+  width:26px;height:26px;border-radius:50%;
+  background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.2);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:all .3s;color:var(--gold);font-size:15px;
+}
+.faq-item.open .faq-icon{background:var(--gold);color:var(--dark);transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease;background:var(--dark3)}
+.faq-item.open .faq-answer{max-height:300px}
+.faq-answer-inner{padding:0 20px 16px;font-size:13px;color:rgba(255,255,255,.6);line-height:1.8}
+
+/* ===== CTA SECTION ===== */
+.cta-section{
+  background:linear-gradient(135deg,var(--dark2) 0%,#1a1535 100%);
+  padding:80px 24px;text-align:center;
+  border-top:1px solid rgba(201,168,76,.1);position:relative;overflow:hidden;
+}
+.cta-section::before{
+  content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(201,168,76,.05) 0%,transparent 70%);pointer-events:none;
+}
+.cta-section h2{font-size:clamp(18px,4vw,36px);font-weight:900;margin-bottom:14px}
+.cta-section p{color:var(--text-muted);font-size:14px;margin-bottom:32px;line-height:1.85}
+.btn-wa-large{
+  background:linear-gradient(135deg,var(--green-wa),var(--green-wa-dark));
+  color:white;padding:14px 36px;border-radius:50px;text-decoration:none;
+  display:inline-block;font-weight:800;font-size:15px;
+  box-shadow:0 10px 30px rgba(37,211,102,.35);transition:all .3s;
+}
+.btn-wa-large:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(37,211,102,.5)}
+
+/* ===== SAFETY BANNER ===== */
+.safety-banner{
+  background:linear-gradient(135deg,#0D1F1A,#0A1810);
+  border-top:1px solid rgba(37,211,102,.15);border-bottom:1px solid rgba(37,211,102,.15);
+  padding:12px 24px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;
+  text-align:center;font-size:12px;
+}
+.safety-item{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.7)}
+
+/* ===== WHATSAPP FLOAT ===== */
+.wa-float{
+  position:fixed;bottom:28px;right:24px;z-index:400;
+  width:58px;height:58px;border-radius:50%;
+  background:linear-gradient(135deg,var(--green-wa),var(--green-wa-dark));
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 28px rgba(37,211,102,.5);
+  text-decoration:none;transition:all .3s;
+  animation:waPulse 2.5s ease infinite;
+}
+.wa-float:hover{transform:scale(1.12);box-shadow:0 12px 36px rgba(37,211,102,.65);animation:none}
+.wa-float svg{width:28px;height:28px;fill:white}
+@keyframes waPulse{
+  0%,100%{box-shadow:0 8px 28px rgba(37,211,102,.5)}
+  50%{box-shadow:0 8px 28px rgba(37,211,102,.5),0 0 0 12px rgba(37,211,102,.1)}
+}
+.wa-float-tooltip{
+  position:absolute;right:68px;top:50%;transform:translateY(-50%);
+  background:var(--dark2);color:white;font-size:11.5px;font-weight:600;
+  padding:5px 12px;border-radius:8px;white-space:nowrap;
+  border:1px solid rgba(255,255,255,.1);
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.wa-float:hover .wa-float-tooltip{opacity:1}
+html[lang="en"] .wa-float{right:auto;left:24px}
+html[lang="en"] .wa-float-tooltip{right:auto;left:68px}
+
+/* ===== SCROLL TOP ===== */
+.scroll-top{
+  position:fixed;bottom:96px;right:26px;
+  width:40px;height:40px;background:rgba(201,168,76,.9);color:var(--dark);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:16px;text-decoration:none;
+  box-shadow:0 6px 18px rgba(201,168,76,.4);transition:all .3s;
+  opacity:0;pointer-events:none;z-index:399;
+}
+.scroll-top.visible{opacity:1;pointer-events:all}
+.scroll-top:hover{transform:translateY(-3px)}
+html[lang="en"] .scroll-top{right:auto;left:90px}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--dark);border-top:1px solid rgba(255,255,255,.04);
+  color:rgba(255,255,255,.35);padding:28px 24px;text-align:center;font-size:12px;line-height:2;
+}
+.footer-message{color:var(--gold);margin-bottom:8px;font-size:13px;font-weight:600}
+.footer-divider{height:1px;background:rgba(255,255,255,.04);margin:14px auto;max-width:300px}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+  .hero{padding:40px 16px 50px}
+  .services-section,.whyus-section,.packages-section,
+  .testimonials-section,.faq-section,.contact-section,
+  .cta-section{padding:60px 16px}
+  .package-card{width:100%;max-width:300px}
+  .service-card{width:100%;max-width:340px}
+  .testimonial-card{width:100%;max-width:340px}
+  .whyus-card{width:100%;max-width:280px}
+  .wa-float{bottom:22px;right:18px;width:52px;height:52px}
+  .scroll-top{right:18px;bottom:86px}
+  html[lang="en"] .scroll-top{left:86px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== CANVAS PARTICLES ===== -->
+<canvas id="particles-canvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.4"></canvas>
+
+<!-- ===== FIXED HEADER ===== -->
+<header id="site-header">
+  <!-- TOP BAR — desktop only -->
+  <div class="top-bar">
+    <div class="top-bar-social">
+      <a href="https://wa.me/97430893030" class="social-icon" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+      </a>
+      <a href="https://www.facebook.com/share/18V4jDZAKL/" class="social-icon" target="_blank" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/dustoff.qatar" class="social-icon" target="_blank" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@dustoff.qatar" class="social-icon" target="_blank" aria-label="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.73a8.17 8.17 0 004.78 1.52V6.79a4.85 4.85 0 01-1.01-.1z"/></svg>
+      </a>
+      <a href="https://snapchat.com/t/KqLSxBTJ" class="social-icon" target="_blank" aria-label="Snapchat">
+        <svg viewBox="0 0 24 24"><path d="M12.065.001C9.063.001 6.179 1.23 4.133 3.362 2.087 5.494.99 8.356.99 11.357c0 .765.067 1.524.2 2.27-.307.203-.645.31-1.03.31a1.69 1.69 0 01-.55-.091l-.001-.001a.337.337 0 00-.113-.017c-.207 0-.386.138-.386.316 0 .137.1.265.274.347.023.011.604.264 1.03.648.296.268.474.582.529.934.05.31.275.544.572.612.104.024.209.037.315.038.31 0 .618-.093.879-.27.357-.245.726-.38 1.08-.38.316 0 .587.087.832.247-.002.046-.003.092-.003.138 0 1.39.66 2.584 1.782 3.304.607.39 1.289.624 1.998.691.072.01.143.018.213.026.205.028.412.065.62.116.46.112.912.294 1.397.56l.009.005c.34.19.712.29 1.083.29.35 0 .69-.088 1.014-.26l.063-.033c.491-.27.95-.455 1.408-.569.208-.05.415-.088.62-.116.07-.008.14-.016.213-.026.71-.067 1.391-.301 1.998-.691 1.122-.72 1.782-1.914 1.782-3.304 0-.046-.001-.092-.003-.138.245-.16.516-.247.832-.247.354 0 .723.135 1.08.38.261.177.57.27.879.27.106-.001.211-.014.315-.038.297-.068.522-.302.572-.612.055-.352.233-.666.529-.934.426-.384 1.007-.637 1.03-.648.174-.082.274-.21.274-.347 0-.178-.179-.316-.386-.316a.337.337 0 00-.113.017l-.001.001a1.69 1.69 0 01-.55.091c-.385 0-.723-.107-1.03-.31.133-.746.2-1.505.2-2.27 0-3.001-1.097-5.863-3.143-7.995C17.921 1.23 15.037.001 12.065.001z"/></svg>
+      </a>
+    </div>
+    <div class="top-bar-contact">
+      <span>📞 <a href="tel:30893030">30893030</a></span>
+      <span>📱 <a href="https://wa.me/97430893030">+974 3089 3030</a></span>
+      <span>✉️ <a href="mailto:dustoff.qatar@gmail.com">dustoff.qatar@gmail.com</a></span>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">عربي</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="logo">
+      <div class="logo-icon">DUST<br>OFF</div>
+      <div class="logo-text ar-only">داست <span>أوف</span></div>
+      <div class="logo-text en-only">Dust <span>Off</span></div>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#home"      class="ar-only">الرئيسية</a>    <a href="#home"      class="en-only">Home</a></li>
+      <li><a href="#services"  class="ar-only">الخدمات</a>     <a href="#services"  class="en-only">Services</a></li>
+      <li><a href="#whyus"     class="ar-only">لماذا نحن</a>   <a href="#whyus"     class="en-only">Why Us</a></li>
+      <li><a href="#packages"  class="ar-only">الباقات</a>     <a href="#packages"  class="en-only">Packages</a></li>
+      <li><a href="#reviews"   class="ar-only">آراء العملاء</a><a href="#reviews"   class="en-only">Reviews</a></li>
+      <li><a href="#faq"       class="ar-only">الأسئلة</a>     <a href="#faq"       class="en-only">FAQ</a></li>
+      <li><a href="#contact"   class="ar-only">تواصل معنا</a>  <a href="#contact"   class="en-only">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/97430893030" class="wa-nav" target="_blank">
+      <span class="ar-only">📱 واتساب</span><span class="en-only">📱 WhatsApp</span>
+    </a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-circle"></div>
+  <div class="hero-bg-circle"></div>
+  <div class="hero-container">
+    <div class="hero-grid">
+      <!-- Image -->
+      <div class="hero-image-wrapper">
+        <div class="hero-img-frame">
+          <img class="hero-main-img" src="box.jpg" alt="داست أوف — البوكس الخشبي الفاخر" loading="eager"
+            onerror="this.src='https://placehold.co/600x420/1C1A2E/C9A84C?text=Dust+Off'">
+        </div>
+        <div class="hero-img-badge ar-only">🌿 Eco-Friendly • تنظيف احترافي</div>
+        <div class="hero-img-badge en-only">🌿 Eco-Friendly • Professional Cleaning</div>
+      </div>
+      <!-- Content -->
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span>⭐</span>
+          <span class="ar-only">خدمات تنظيف احترافية للشركات — قطر</span>
+          <span class="en-only">Professional Cleaning Solutions — Qatar</span>
+        </div>
+        <h1>
+          <span class="ar-only">تنظيف احترافي وتعطير فاخر</span>
+          <span class="en-only">Premium Cleaning &</span>
+          <em>
+            <span class="ar-only">للمكاتب والمنشآت في قطر</span>
+            <span class="en-only">Fragrance for Businesses in Qatar</span>
+          </em>
+        </h1>
+        <p class="hero-desc ar-only">داست أوف توفر حلول تنظيف وتعطير متكاملة للشركات والمنشآت التجارية. منتجات طبيعية 100٪ مع نظام تبديل دوري يضمن لك النظافة المستمرة دون أي جهد.</p>
+        <p class="hero-desc en-only">Dust Off provides complete cleaning and fragrance solutions for businesses. 100% natural products with a periodic replacement system ensuring continuous cleanliness effortlessly.</p>
+        <div class="hero-buttons">
+          <a href="#packages" class="btn-primary ar-only">اشترك الآن — ابدأ من 300 ر.ق</a>
+          <a href="#packages" class="btn-primary en-only">Subscribe Now — From 300 QAR</a>
+          <a href="#services" class="btn-outline ar-only">تعرف على خدماتنا</a>
+          <a href="#services" class="btn-outline en-only">Explore Services</a>
+        </div>
+        <!-- Stats strip -->
+        <div class="hero-stats-strip">
+          <div class="hero-stat-item">
+            <div class="stat-num">500+</div>
+            <div class="stat-lbl ar-only">عميل تجاري</div>
+            <div class="stat-lbl en-only">Business Clients</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="stat-num">3+</div>
+            <div class="stat-lbl ar-only">سنوات خبرة</div>
+            <div class="stat-lbl en-only">Years in Qatar</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="stat-num">100%</div>
+            <div class="stat-lbl ar-only">طبيعي وآمن</div>
+            <div class="stat-lbl en-only">Natural & Safe</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="stat-num">24h</div>
+            <div class="stat-lbl ar-only">رد سريع</div>
+            <div class="stat-lbl en-only">Fast Response</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner">
+    <span class="marquee-item">🏢 مكاتب وشركات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🍽️ مطاعم وكافيهات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏥 عيادات ومراكز طبية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏨 فنادق فاخرة <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🛍️ مراكز تجارية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏫 مراكز تعليمية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🎭 قاعات وشو روم <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💆 مراكز تجميل وسبا <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏋️ أندية رياضية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🦷 عيادات أسنان <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🚗 معارض سيارات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✨ Deep Cleaning <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🌿 Eco-Friendly <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💎 Premium Fragrance <span class="marquee-dot"></span></span>
+    <!-- duplicate -->
+    <span class="marquee-item">🏢 مكاتب وشركات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🍽️ مطاعم وكافيهات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏥 عيادات ومراكز طبية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏨 فنادق فاخرة <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🛍️ مراكز تجارية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏫 مراكز تعليمية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🎭 قاعات وشو روم <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💆 مراكز تجميل وسبا <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🏋️ أندية رياضية <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🦷 عيادات أسنان <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🚗 معارض سيارات <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✨ Deep Cleaning <span class="marquee-dot"></span></span>
+    <span class="marquee-item">🌿 Eco-Friendly <span class="marquee-dot"></span></span>
+    <span class="marquee-item">💎 Premium Fragrance <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section class="services-section" id="services">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● خدماتنا</div>
+    <div class="section-label en-only">● OUR SERVICES</div>
+    <h2 class="section-title ar-only">حلول تنظيف متكاملة</h2>
+    <h2 class="section-title en-only">Complete Cleaning Solutions</h2>
+    <p class="section-subtitle ar-only">ثلاث مجموعات متخصصة تغطي كل احتياجات منشأتك</p>
+    <p class="section-subtitle en-only">Three specialized kits covering every need of your facility</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-card-top">
+        <img class="service-img" src="windows.png" alt="مجموعة الزجاج" loading="lazy"
+          onerror="this.src='https://placehold.co/400x300/1a2a4a/C9A84C?text=Glass'">
+      </div>
+      <div class="service-content">
+        <h3 class="service-title ar-only">مجموعة الزجاج</h3>
+        <h3 class="service-title en-only">Glass Kit</h3>
+        <div class="service-price">300 <small>ر.ق / QAR</small></div>
+        <p class="service-desc ar-only">قفاز متخصص يزيل الغبار ويلمع الأسطح الزجاجية بدون بقع — مع عطر منعش يدوم</p>
+        <p class="service-desc en-only">Specialized glove removes dust & polishes glass spotlessly — with lasting fresh fragrance</p>
+        <a href="https://wa.me/97430893030?text=أرغب%20في%20خدمة%20الزجاج" class="btn-order ar-only">اطلب الخدمة</a>
+        <a href="https://wa.me/97430893030?text=I%20want%20Glass%20service" class="btn-order en-only">Order Now</a>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-card-top">
+        <img class="service-img" src="لاخء2.png" alt="مجموعة الأرضيات" loading="lazy"
+          onerror="this.src='https://placehold.co/400x300/1a2a1a/C9A84C?text=Floors'">
+      </div>
+      <div class="service-content">
+        <h3 class="service-title ar-only">مجموعة الأرضيات</h3>
+        <h3 class="service-title en-only">Floors Kit</h3>
+        <div class="service-price">400 <small>ر.ق / QAR</small></div>
+        <p class="service-desc ar-only">موبات متطورة للرخام والباركيه والسيراميك — تلمع وتعطر في خطوة واحدة</p>
+        <p class="service-desc en-only">Advanced mops for marble, parquet, ceramic — shines and scents in one step</p>
+        <a href="https://wa.me/97430893030?text=أرغب%20في%20خدمة%20الأرضيات" class="btn-order ar-only">اطلب الخدمة</a>
+        <a href="https://wa.me/97430893030?text=I%20want%20Floors%20service" class="btn-order en-only">Order Now</a>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-card-top">
+        <img class="service-img" src="mob&w.png" alt="مجموعة الأسطح" loading="lazy"
+          onerror="this.src='https://placehold.co/400x300/2a1a0a/C9A84C?text=Wood'">
+      </div>
+      <div class="service-content">
+        <h3 class="service-title ar-only">مجموعة الأسطح والخشبيات</h3>
+        <h3 class="service-title en-only">Surfaces & Wood Kit</h3>
+        <div class="service-price">350 <small>ر.ق / QAR</small></div>
+        <p class="service-desc ar-only">للمكاتب والأبواب والطاولات — يُحيي اللمعان ويحمي الأسطح الخشبية</p>
+        <p class="service-desc en-only">For desks, doors, tables — revives shine & protects wood surfaces</p>
+        <a href="https://wa.me/97430893030?text=أرغب%20في%20خدمة%20الأسطح" class="btn-order ar-only">اطلب الخدمة</a>
+        <a href="https://wa.me/97430893030?text=I%20want%20Surfaces%20service" class="btn-order en-only">Order Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products mini -->
+  <div style="text-align:center;margin-top:48px" class="reveal">
+    <p class="section-label ar-only">● ما بداخل البوكس الخشبي</p>
+    <p class="section-label en-only">● WHAT'S INSIDE THE BOX</p>
+  </div>
+  <div class="products-mini">
+    <div class="product-mini-card reveal reveal-delay-1">
+      <img class="product-mini-img" src="mob.png" alt="موب أرضيات" loading="lazy"
+        onerror="this.src='https://placehold.co/200x200/A8753A/white?text=Mop'">
+      <div class="product-mini-title ar-only">🧹 موب أرضيات</div>
+      <div class="product-mini-title en-only">🧹 Floor Mop</div>
+      <div class="product-mini-desc ar-only">رخام • باركيه • سيراميك</div>
+      <div class="product-mini-desc en-only">Marble • Parquet • Ceramic</div>
+    </div>
+    <div class="product-mini-card reveal reveal-delay-2">
+      <img class="product-mini-img" src="gloves.png" alt="قفاز خشبيات" loading="lazy"
+        onerror="this.src='https://placehold.co/200x200/6B3FA0/white?text=Glove'">
+      <div class="product-mini-title ar-only">🧤 قفاز خشبيات</div>
+      <div class="product-mini-title en-only">🧤 Wood Glove</div>
+      <div class="product-mini-desc ar-only">مكاتب • أبواب • طاولات</div>
+      <div class="product-mini-desc en-only">Desks • Doors • Tables</div>
+    </div>
+    <div class="product-mini-card reveal reveal-delay-3">
+      <img class="product-mini-img" src="Gemini_Generated_Image_y2a7h6y2a7h6y2a7.png" alt="قفاز زجاج" loading="lazy"
+        onerror="this.src='https://placehold.co/200x200/9B8EC4/white?text=Glass'">
+      <div class="product-mini-title ar-only">🪟 قفاز زجاج</div>
+      <div class="product-mini-title en-only">🪟 Glass Glove</div>
+      <div class="product-mini-desc ar-only">بريق بدون بقع • منعش</div>
+      <div class="product-mini-desc en-only">Spotless shine • Fresh</div>
+    </div>
+  </div>
+
+  <!-- Scents -->
+  <div style="text-align:center;margin-top:36px" class="reveal">
+    <p class="section-label ar-only">● اختار عطرك</p>
+    <p class="section-label en-only">● CHOOSE YOUR SCENT</p>
+    <div class="scents-row">
+      <div class="scent-pill">💜 <span class="ar-only">لافندر — هادئ ومريح</span><span class="en-only">Lavender — Calm & Soothing</span></div>
+      <div class="scent-pill">🍋 <span class="ar-only">ليمون — منعش وحيوي</span><span class="en-only">Lemon — Fresh & Energetic</span></div>
+      <div class="scent-pill">🪵 <span class="ar-only">عود — فاخر وعربي</span><span class="en-only">Oud — Luxury Oriental</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="whyus-section" id="whyus">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● لماذا داست أوف</div>
+    <div class="section-label en-only">● WHY DUST OFF</div>
+    <h2 class="section-title ar-only">🏆 مزايانا التنافسية</h2>
+    <h2 class="section-title en-only">🏆 Our Competitive Advantages</h2>
+    <p class="section-subtitle ar-only">ليس مجرد تنظيف — تجربة متكاملة تعكس احترافية مكانك</p>
+    <p class="section-subtitle en-only">Not just cleaning — a complete experience reflecting your space's professionalism</p>
+  </div>
+  <div class="whyus-grid">
+    <div class="whyus-card reveal reveal-delay-1">
+      <span class="whyus-icon">🌿</span>
+      <div class="whyus-title ar-only">100% طبيعي وآمن</div>
+      <div class="whyus-title en-only">100% Natural & Safe</div>
+      <div class="whyus-desc ar-only">مواد طبيعية بالكامل، آمنة على الصحة ومناسبة للعيادات والمطاعم</div>
+      <div class="whyus-desc en-only">Fully natural materials, safe for health, suitable for clinics & restaurants</div>
+    </div>
+    <div class="whyus-card reveal reveal-delay-2">
+      <span class="whyus-icon">🔄</span>
+      <div class="whyus-title ar-only">نظام تبديل دوري ذكي</div>
+      <div class="whyus-title en-only">Smart Periodic Swap</div>
+      <div class="whyus-desc ar-only">نزور موقعك كل 5 أو 7 أو 10 أيام ونبدل المنتجات تلقائياً دون أي جهد منك</div>
+      <div class="whyus-desc en-only">We visit every 5, 7, or 10 days and swap products automatically — zero effort from you</div>
+    </div>
+    <div class="whyus-card reveal reveal-delay-3">
+      <span class="whyus-icon">📦</span>
+      <div class="whyus-title ar-only">تغليف فاخر ومنظم</div>
+      <div class="whyus-title en-only">Luxury Packaging</div>
+      <div class="whyus-desc ar-only">البوكس الخشبي الفاخر مصنّع يدوياً بأعلى معايير الجودة والأناقة</div>
+      <div class="whyus-desc en-only">Handmade luxury wooden box crafted to the highest quality standards</div>
+    </div>
+    <div class="whyus-card reveal reveal-delay-1">
+      <span class="whyus-icon">🚀</span>
+      <div class="whyus-title ar-only">توصيل سريع وموثوق</div>
+      <div class="whyus-title en-only">Fast & Reliable Delivery</div>
+      <div class="whyus-desc ar-only">نغطي جميع مناطق الدوحة بالتوصيل المجاني لجميع الباقات</div>
+      <div class="whyus-desc en-only">Covering all Doha areas with free delivery across all plans</div>
+    </div>
+    <div class="whyus-card reveal reveal-delay-2">
+      <span class="whyus-icon">💬</span>
+      <div class="whyus-title ar-only">دعم واتساب فوري</div>
+      <div class="whyus-title en-only">Instant WhatsApp Support</div>
+      <div class="whyus-desc ar-only">فريقنا متاح عبر الواتساب للرد على استفساراتك في أي وقت</div>
+      <div class="whyus-desc en-only">Our team is available via WhatsApp to answer your queries anytime</div>
+    </div>
+    <div class="whyus-card reveal reveal-delay-3">
+      <span class="whyus-icon">⚙️</span>
+      <div class="whyus-title ar-only">مرونة كاملة</div>
+      <div class="whyus-title en-only">Full Flexibility</div>
+      <div class="whyus-desc ar-only">لا عقود مُلزِمة — يمكنك تعديل أو إلغاء اشتراكك في أي وقت</div>
+      <div class="whyus-desc en-only">No binding contracts — modify or cancel anytime you want</div>
+    </div>
+  </div>
+
+  <!-- Guarantees -->
+  <div class="guarantees-strip reveal">
+    <div class="guarantee-tag"><span>✅</span><span class="ar-only">ضمان الجودة لكل منتج</span><span class="en-only">Quality Guarantee on every product</span></div>
+    <div class="guarantee-tag"><span>✅</span><span class="ar-only">مواد طبيعية 100٪</span><span class="en-only">100% Natural Ingredients</span></div>
+    <div class="guarantee-tag"><span>✅</span><span class="ar-only">لا عقود مُلزِمة</span><span class="en-only">No Binding Contracts</span></div>
+    <div class="guarantee-tag"><span>✅</span><span class="ar-only">توصيل مجاني دائم</span><span class="en-only">Free Delivery Always</span></div>
+    <div class="guarantee-tag"><span>✅</span><span class="ar-only">سجل تجاري: 242405</span><span class="en-only">Registered CR: 242405</span></div>
+  </div>
+</section>
+
+<!-- SAFETY BANNER -->
+<div class="safety-banner">
+  <div class="safety-item ar-only">✅ منتج جاهز ومغلف — للأسطح الجافة فقط</div>
+  <div class="safety-item en-only">✅ Ready-to-use & sealed — Dry surfaces only</div>
+  <div class="safety-item ar-only">⚠️ لا يُستخدم على الأسطح المبللة — يُحفظ بعيداً عن النار</div>
+  <div class="safety-item en-only">⚠️ Do not use on wet surfaces — Keep away from fire</div>
+</div>
+
+<!-- ===== PACKAGES ===== -->
+<section class="packages-section" id="packages">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● باقاتنا</div>
+    <div class="section-label en-only">● OUR PLANS</div>
+    <h2 class="section-title ar-only">📦 اختار الباقة المناسبة لك</h2>
+    <h2 class="section-title en-only">📦 Choose Your Perfect Plan</h2>
+    <p class="section-subtitle ar-only">نظام تبديل دوري — منشأتك نظيفة دايماً بدون أي مجهود منك</p>
+    <p class="section-subtitle en-only">Periodic swap system — your facility always clean with zero effort</p>
+  </div>
+  <div class="packages-grid">
+    <div class="package-card reveal reveal-delay-1">
+      <span class="package-icon">🥈</span>
+      <div class="package-name ar-only">فضية</div><div class="package-name en-only">Silver</div>
+      <div class="package-days ar-only">🔄 تبديل كل 10 أيام</div><div class="package-days en-only">🔄 Swap every 10 days</div>
+      <div class="package-divider"></div>
+      <div class="package-price">300 <span>ر.ق</span></div>
+      <ul class="package-features">
+        <li class="ar-only">توصيل مجاني</li><li class="en-only">Free delivery</li>
+        <li class="ar-only">تبديل كل 10 أيام</li><li class="en-only">Swap every 10 days</li>
+        <li class="ar-only">عطر مختار</li><li class="en-only">Selected scent</li>
+        <li class="ar-only">دعم واتساب</li><li class="en-only">WhatsApp support</li>
+      </ul>
+      <a href="https://wa.me/97430893030?text=أرغب%20في%20الباقة%20الفضية" class="package-btn ar-only">ابدأ الآن</a>
+      <a href="https://wa.me/97430893030?text=I%20want%20Silver%20package" class="package-btn en-only">Start Now</a>
+    </div>
+    <div class="package-card popular reveal reveal-delay-2">
+      <div class="popular-badge ar-only">⭐ الأكثر طلباً</div>
+      <div class="popular-badge en-only">⭐ Most Popular</div>
+      <span class="package-icon">🥇</span>
+      <div class="package-name ar-only">ذهبية</div><div class="package-name en-only">Gold</div>
+      <div class="package-days ar-only">🔄 تبديل كل 7 أيام</div><div class="package-days en-only">🔄 Swap every 7 days</div>
+      <div class="package-divider"></div>
+      <div class="package-price">400 <span>ر.ق</span></div>
+      <ul class="package-features">
+        <li class="ar-only">توصيل أولوية</li><li class="en-only">Priority delivery</li>
+        <li class="ar-only">تبديل كل 7 أيام</li><li class="en-only">Swap every 7 days</li>
+        <li class="ar-only">حرية اختيار العطر</li><li class="en-only">Free scent choice</li>
+        <li class="ar-only">دعم واتساب مباشر</li><li class="en-only">Direct WhatsApp support</li>
+      </ul>
+      <a href="https://wa.me/97430893030?text=أرغب%20في%20الباقة%20الذهبية" class="package-btn ar-only">ابدأ الآن</a>
+      <a href="https://wa.me/97430893030?text=I%20want%20Gold%20package" class="package-btn en-only">Start Now</a>
+    </div>
+    <div class="package-card reveal reveal-delay-3">
+      <span class="package-icon">💎</span>
+      <div class="package-name ar-only">بلاتينية</div><div class="package-name en-only">Platinum</div>
+      <div class="package-days ar-only">🔄 تبديل كل 5 أيام</div><div class="package-days en-only">🔄 Swap every 5 days</div>
+      <div class="package-divider"></div>
+      <div class="package-price">500 <span>ر.ق</span></div>
+      <ul class="package-features">
+        <li class="ar-only">توصيل VIP</li><li class="en-only">VIP delivery</li>
+        <li class="ar-only">تبديل كل 5 أيام</li><li class="en-only">Swap every 5 days</li>
+        <li class="ar-only">جميع العطور متاحة</li><li class="en-only">All scents available</li>
+        <li class="ar-only">أولوية قصوى 24/7</li><li class="en-only">Top priority 24/7</li>
+      </ul>
+      <a href="https://wa.me/97430893030?text=أرغب%20في%20الباقة%20البلاتينية" class="package-btn ar-only">ابدأ الآن</a>
+      <a href="https://wa.me/97430893030?text=I%20want%20Platinum%20package" class="package-btn en-only">Start Now</a>
+    </div>
+  </div>
+  <!-- Mini CTA under packages -->
+  <div style="margin-top:32px;text-align:center" class="reveal">
+    <a href="https://wa.me/97430893030?text=أريد%20استشارة%20مجانية%20للباقة%20المناسبة" class="btn-primary ar-only" style="font-size:13px">💬 مش عارف تختار؟ تواصل معنا للاستشارة</a>
+    <a href="https://wa.me/97430893030?text=I%20need%20help%20choosing%20the%20right%20package" class="btn-primary en-only" style="font-size:13px">💬 Not sure? Contact us for free advice</a>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials-section" id="reviews">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● آراء عملائنا</div>
+    <div class="section-label en-only">● CLIENT REVIEWS</div>
+    <h2 class="section-title ar-only">💬 ماذا يقول عملاؤنا؟</h2>
+    <h2 class="section-title en-only">💬 What Our Clients Say</h2>
+    <p class="section-subtitle ar-only">أكثر من 500 عميل تجاري يثقون في داست أوف</p>
+    <p class="section-subtitle en-only">Over 500 business clients trust Dust Off</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal reveal-delay-1">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text ar-only">"خدمة استثنائية! المنتجات عالية الجودة والرائحة رائعة. فريق داست أوف محترف جداً ومتجاوبين على الدوام."</p>
+      <p class="testimonial-text en-only">"Exceptional service! High-quality products with amazing fragrance. The Dust Off team is very professional and always responsive."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">أ</div>
+        <div>
+          <div class="testimonial-name ar-only">أحمد الكواري</div>
+          <div class="testimonial-name en-only">Ahmed Al-Kuwari</div>
+          <div class="testimonial-role ar-only">مدير مطعم — الدوحة</div>
+          <div class="testimonial-role en-only">Restaurant Manager — Doha</div>
+          <div class="testimonial-badge ar-only">باقة ذهبية</div>
+          <div class="testimonial-badge en-only">Gold Plan</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-2">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text ar-only">"منتجات آمنة وفعّالة. مريحة جداً للاستخدام في العيادة، وعملائنا يلاحظون الفرق دائماً."</p>
+      <p class="testimonial-text en-only">"Safe and effective products. Very convenient for clinic use — clients always notice the difference."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">س</div>
+        <div>
+          <div class="testimonial-name ar-only">د. سارة المنصوري</div>
+          <div class="testimonial-name en-only">Dr. Sara Al-Mansouri</div>
+          <div class="testimonial-role ar-only">طبيبة — عيادة خاصة</div>
+          <div class="testimonial-role en-only">Doctor — Private Clinic</div>
+          <div class="testimonial-badge ar-only">باقة بلاتينية</div>
+          <div class="testimonial-badge en-only">Platinum Plan</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-3">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text ar-only">"وفرت على شركتنا الكثير من الوقت. النظام الدوري ذكي جداً ونحن مع داست أوف من أول يوم."</p>
+      <p class="testimonial-text en-only">"Saved our company so much time. The periodic system is brilliant — been with Dust Off since day one."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">م</div>
+        <div>
+          <div class="testimonial-name ar-only">محمد الشمري</div>
+          <div class="testimonial-name en-only">Mohammed Al-Shammari</div>
+          <div class="testimonial-role ar-only">مدير إداري — شركة تجارية</div>
+          <div class="testimonial-role en-only">Admin Manager — Trading Co.</div>
+          <div class="testimonial-badge ar-only">باقة فضية</div>
+          <div class="testimonial-badge en-only">Silver Plan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Google Reviews note -->
+  <div class="reviews-note reveal">
+    <p class="ar-only">هذه بعض آراء عملائنا الحقيقيين. لمزيد من التقييمات، تواصل معنا أو تابعنا على حساباتنا على منصات التواصل الاجتماعي.</p>
+    <p class="en-only">These are real client testimonials. For more reviews, contact us or follow our social media accounts.</p>
+    <a href="https://wa.me/97430893030?text=أريد%20معرفة%20المزيد%20عن%20تجارب%20العملاء" class="btn-primary ar-only" style="font-size:12.5px">📱 تحدث مع عميل حقيقي</a>
+    <a href="https://wa.me/97430893030?text=I%20want%20to%20know%20more%20about%20client%20experiences" class="btn-primary en-only" style="font-size:12.5px">📱 Talk to a Real Client</a>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-section" id="faq">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● الأسئلة الشائعة</div>
+    <div class="section-label en-only">● FAQ</div>
+    <h2 class="section-title ar-only">❓ الأسئلة الشائعة</h2>
+    <h2 class="section-title en-only">❓ Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-container">
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span class="ar-only">ما هو نظام التبديل الدوري؟</span>
+        <span class="en-only">What is the periodic replacement system?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-inner ar-only">نقوم بزيارتك دورياً حسب باقتك (كل 5 أو 7 أو 10 أيام) لاستبدال المنتجات بأخرى جديدة طازجة، مما يضمن لك النظافة المستمرة دون أي تعب منك.</div><div class="faq-answer-inner en-only">We visit you periodically per your plan (every 5, 7, or 10 days) to replace used products with fresh ones, ensuring continuous cleanliness without any effort from you.</div></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span class="ar-only">هل المنتجات آمنة للعيادات والمطاعم؟</span>
+        <span class="en-only">Are products safe for clinics and restaurants?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-inner ar-only">نعم، جميع منتجاتنا مصنوعة من مواد طبيعية 100٪ وآمنة تماماً، مما يجعلها مثالية للبيئات الحساسة كالعيادات والمطاعم ومراكز الأطفال.</div><div class="faq-answer-inner en-only">Yes, all our products are 100% natural and completely safe, making them ideal for sensitive environments like clinics, restaurants, and children's centers.</div></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span class="ar-only">هل يمكنني تغيير العطر في كل زيارة؟</span>
+        <span class="en-only">Can I change the scent at each visit?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-inner ar-only">بالتأكيد! يمكنك اختيار العطر في كل زيارة. عملاء الذهب والبلاتين يتمتعون بحرية كاملة في الاختيار من بين اللافندر، الليمون، والعود.</div><div class="faq-answer-inner en-only">Absolutely! You can choose your scent at each visit. Gold and Platinum clients have full freedom of choice from lavender, lemon, and oud.</div></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span class="ar-only">ما هي مناطق التغطية في قطر؟</span>
+        <span class="en-only">What areas in Qatar do you cover?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-inner ar-only">نغطي جميع مناطق الدوحة وضواحيها. تواصل معنا عبر الواتساب لتأكيد التغطية في منطقتك.</div><div class="faq-answer-inner en-only">We cover all areas of Doha and suburbs. Contact us via WhatsApp to confirm coverage in your area.</div></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span class="ar-only">كيف أُلغي أو أُغيّر باقتي؟</span>
+        <span class="en-only">How can I cancel or change my plan?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer"><div class="faq-answer-inner ar-only">تواصل معنا في أي وقت عبر الواتساب لتعديل أو إلغاء اشتراكك. لا توجد عقود مُلزِمة — راحتك أولويتنا.</div><div class="faq-answer-inner en-only">Contact us anytime via WhatsApp to modify or cancel. No binding contracts — your comfort is our priority.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="section-header reveal">
+    <div class="section-label ar-only">● تواصل معنا</div>
+    <div class="section-label en-only">● CONTACT US</div>
+    <h2 class="section-title ar-only">📞 أرسل طلبك الآن</h2>
+    <h2 class="section-title en-only">📞 Send Your Request Now</h2>
+    <p class="section-subtitle ar-only">سنرد عليك خلال دقائق عبر الواتساب</p>
+    <p class="section-subtitle en-only">We'll reply within minutes via WhatsApp</p>
+  </div>
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📱</div>
+        <div><div class="contact-detail-label ar-only">واتساب</div><div class="contact-detail-label en-only">WhatsApp</div><div class="contact-detail-value"><a href="https://wa.me/97430893030">+974 3089 3030</a></div></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div><div class="contact-detail-label ar-only">هاتف</div><div class="contact-detail-label en-only">Phone</div><div class="contact-detail-value"><a href="tel:30893030">30893030</a></div></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">✉️</div>
+        <div><div class="contact-detail-label ar-only">بريد إلكتروني</div><div class="contact-detail-label en-only">Email</div><div class="contact-detail-value"><a href="mailto:dustoff.qatar@gmail.com">dustoff.qatar@gmail.com</a></div></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div><div class="contact-detail-label ar-only">الموقع</div><div class="contact-detail-label en-only">Location</div><div class="contact-detail-value ar-only">الدوحة — قطر</div><div class="contact-detail-value en-only">Doha — Qatar</div></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🏛️</div>
+        <div><div class="contact-detail-label ar-only">السجل التجاري</div><div class="contact-detail-label en-only">Commercial Registration</div><div class="contact-detail-value">242405</div></div>
+      </div>
+    </div>
+    <!-- FORM with loading + success -->
+    <form class="contact-form reveal" id="contact-form" onsubmit="sendToWhatsApp(event)">
+      <div class="form-row">
+        <label class="ar-only">اسم المنشأة *</label><label class="en-only">Company Name *</label>
+        <input type="text" id="company" placeholder="مثال: مطعم النجوم" required>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">اسم المسؤول *</label><label class="en-only">Contact Person *</label>
+        <input type="text" id="cname" required>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">رقم الهاتف *</label><label class="en-only">Phone *</label>
+        <input type="tel" id="phone" placeholder="+974 XXXX XXXX" required>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">نوع النشاط</label><label class="en-only">Sector</label>
+        <select id="sector">
+          <option>مكاتب وشركات</option><option>مطاعم وكافيهات</option>
+          <option>عيادات ومراكز طبية</option><option>فنادق</option>
+          <option>مراكز تجارية</option><option>مراكز تعليمية</option>
+          <option>قاعات وفعاليات</option><option>مراكز تجميل</option><option>أخرى</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">الباقة المطلوبة</label><label class="en-only">Desired Package</label>
+        <select id="package">
+          <option>فضية — كل 10 أيام (300 ر.ق)</option>
+          <option>ذهبية — كل 7 أيام (400 ر.ق)</option>
+          <option>بلاتينية — كل 5 أيام (500 ر.ق)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">العطر المفضل</label><label class="en-only">Preferred Scent</label>
+        <select id="scent"><option>عود فاخر 🪵</option><option>لافندر 💜</option><option>ليمون 🍋</option></select>
+      </div>
+      <div class="form-row">
+        <label class="ar-only">تفاصيل إضافية</label><label class="en-only">Additional Notes</label>
+        <textarea id="message" rows="2" placeholder="..."></textarea>
+      </div>
+      <button type="submit" class="submit-btn" id="submit-btn">
+        <span class="btn-spinner" id="btn-spinner"></span>
+        <span id="btn-text-ar" class="ar-only">📩 إرسال الطلب عبر واتساب</span>
+        <span id="btn-text-en" class="en-only">📩 Send via WhatsApp</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <h2 class="ar-only">✨ مش بس تنظيف — تجربة فاخرة لمكانك</h2>
+  <h2 class="en-only">✨ Not Just Cleaning — A Luxury Experience</h2>
+  <p class="ar-only">انضم لأكثر من 500 منشأة تجارية في قطر تثق في داست أوف يومياً.<br>تواصل معنا الآن وابدأ رحلة نظافة لا تحتاج منك أي جهد.</p>
+  <p class="en-only">Join 500+ businesses in Qatar that trust Dust Off daily.<br>Contact us now and start a cleanliness journey that requires zero effort from you.</p>
+  <a href="https://wa.me/97430893030" class="btn-wa-large" target="_blank">
+    <span class="ar-only">📱 تواصل معنا — +974 3089 3030</span>
+    <span class="en-only">📱 Contact Us — +974 3089 3030</span>
+  </a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-message ar-only">"نحن فكرنا في راحتك.. وهذه بداية نجاحنا، وأنت شريك النجاح معنا"</div>
+  <div class="footer-message en-only">"We thought of your comfort.. that's the beginning of our success, and you are our success partner"</div>
+  <div class="ar-only">داست أوف للتنظيفات والتجارة والمقاولات</div>
+  <div class="en-only">Dust Off Cleaning & Trading Contracting</div>
+  <div style="margin-top:8px">
+    📞 <a href="tel:30893030" style="color:var(--gold);text-decoration:none">30893030</a> &nbsp;|&nbsp;
+    📱 <a href="https://wa.me/97430893030" style="color:var(--gold);text-decoration:none">+974 3089 3030</a> &nbsp;|&nbsp;
+    ✉️ <a href="mailto:dustoff.qatar@gmail.com" style="color:var(--gold);text-decoration:none">dustoff.qatar@gmail.com</a>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="ar-only">سجل تجاري: 242405 | الدوحة — قطر | © 2026 جميع الحقوق محفوظة</div>
+  <div class="en-only">CR: 242405 | Doha — Qatar | © 2026 All Rights Reserved</div>
+</footer>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a href="https://wa.me/97430893030" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <div class="wa-float-tooltip ar-only">تحدث معنا الآن 👋</div>
+  <div class="wa-float-tooltip en-only">Chat with us 👋</div>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+</a>
+
+<!-- SCROLL TOP -->
+<a href="#home" class="scroll-top" id="scrollTop" aria-label="Back to top">↑</a>
+
+<!-- SUCCESS POPUP -->
+<div class="success-popup" id="success-popup" onclick="closeSuccess()">
+  <div class="success-box" onclick="event.stopPropagation()">
+    <span class="success-icon">🎉</span>
+    <div class="success-title ar-only">تم إرسال طلبك!</div>
+    <div class="success-title en-only">Request Sent!</div>
+    <p class="success-msg ar-only">سيتم فتح واتساب لإتمام الطلب. فريقنا سيرد عليك في أقرب وقت.</p>
+    <p class="success-msg en-only">WhatsApp will open to complete your request. Our team will reply shortly.</p>
+    <button class="success-close" onclick="closeSuccess()">
+      <span class="ar-only">ممتاز 👍</span><span class="en-only">Great 👍</span>
+    </button>
+  </div>
+</div>
+
+<script>
+/* ===== PARTICLES ===== */
+(function(){
+  var c=document.getElementById('particles-canvas');
+  if(!c)return;
+  var ctx=c.getContext('2d');
+  var pts=[];
+  function resize(){c.width=window.innerWidth;c.height=window.innerHeight}
+  resize();window.addEventListener('resize',resize);
+  for(var i=0;i<55;i++){
+    pts.push({
+      x:Math.random()*window.innerWidth,
+      y:Math.random()*window.innerHeight,
+      r:Math.random()*1.5+.4,
+      vx:(Math.random()-.5)*.25,
+      vy:(Math.random()-.5)*.25,
+      a:Math.random()*.5+.2
+    });
+  }
+  function draw(){
+    ctx.clearRect(0,0,c.width,c.height);
+    pts.forEach(function(p){
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle='rgba(201,168,76,'+p.a+')';
+      ctx.fill();
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>c.width)p.vx*=-1;
+      if(p.y<0||p.y>c.height)p.vy*=-1;
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ===== SCROLL REVEAL ===== */
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}
+    });
+  },{threshold:.12});
+  els.forEach(function(el){obs.observe(el)});
+})();
+
+/* ===== HEADER PADDING ===== */
+function updatePadding(){
+  var h=document.getElementById('site-header');
+  if(h)document.body.style.paddingTop=h.offsetHeight+'px';
+}
+updatePadding();
+window.addEventListener('resize',updatePadding);
+
+/* ===== LANGUAGE ===== */
+function setLang(lang){
+  var html=document.getElementById('html-root');
+  html.setAttribute('lang',lang);
+  html.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+  document.getElementById('btn-ar').classList.toggle('active',lang==='ar');
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+  localStorage.setItem('dustoff-lang',lang);
+  updatePadding();
+}
+var sl=localStorage.getItem('dustoff-lang');
+if(sl&&sl!=='ar')setLang(sl);
+
+/* ===== FAQ ===== */
+function toggleFaq(btn){
+  var item=btn.closest('.faq-item');
+  var open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(function(el){el.classList.remove('open')});
+  if(!open)item.classList.add('open');
+}
+
+/* ===== SCROLL TOP ===== */
+window.addEventListener('scroll',function(){
+  document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>400);
+});
+
+/* ===== FORM ===== */
+function sendToWhatsApp(e){
+  e.preventDefault();
+  var btn=document.getElementById('submit-btn');
+  var spinner=document.getElementById('btn-spinner');
+  // Loading state
+  btn.disabled=true;
+  spinner.style.display='inline-block';
+  function g(id){var el=document.getElementById(id);return el?el.value.trim():''}
+  var company=g('company'),name=g('cname'),phone=g('phone');
+  if(!company||!name||!phone){
+    btn.disabled=false;spinner.style.display='none';
+    alert('الرجاء ملء الحقول المطلوبة *');return;
+  }
+  var text='🟣 *طلب اشتراك جديد — داست أوف* 🟣\n\n'
+    +'🏢 المنشأة: '+company+'\n'
+    +'👤 المسؤول: '+name+'\n'
+    +'📞 الهاتف: '+phone+'\n'
+    +'📂 القطاع: '+g('sector')+'\n'
+    +'📦 الباقة: '+g('package')+'\n'
+    +'🌸 العطر: '+g('scent')+'\n'
+    +'📝 ملاحظات: '+(g('message')||'لا يوجد')+'\n\n'
+    +'✨ نحن فكرنا في راحتك.. وأنت شريك النجاح معنا';
+  setTimeout(function(){
+    window.open('https://wa.me/97430893030?text='+encodeURIComponent(text),'_blank');
+    btn.disabled=false;spinner.style.display='none';
+    document.getElementById('success-popup').classList.add('show');
+    document.getElementById('contact-form').reset();
+  },800);
+}
+function closeSuccess(){
+  document.getElementById('success-popup').classList.remove('show');
+}
+</script>
+</body>
+</html>
